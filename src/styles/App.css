@@ -1,0 +1,146 @@
+#root {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: var(--header-height) minmax(0px, 1fr) minmax(
+      0px var(--footer-height)
+    );
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+  min-height: 100vh;
+  position: relative;
+}
+
+header {
+  grid-area: header;
+}
+
+main {
+  grid-area: main;
+  overflow-y: auto;
+}
+
+footer {
+  grid-area: footer;
+}
+
+header {
+  background-color: var(--color-purple-900);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: var(--header-height);
+}
+
+.header-logo-title {
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: var(--header-height) 1fr;
+  grid-template-areas: "logo title";
+  gap: 1rem;
+}
+
+.logo {
+  display: block;
+  grid-area: logo;
+  background-image: url("/logo.png");
+  background-size: contain;
+  height: var(--header-height);
+  width: var(--header-height);
+}
+
+header h1 {
+  grid-area: title;
+  height: fit-content;
+  align-self: center;
+}
+
+header > nav {
+  display: flex;
+  margin-right: 1.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  background-color: var(--color-mono-300);
+  padding: 4rem;
+}
+
+.footer-logo-socials {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.socials {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+}
+
+.socials-icon {
+  width: var(--icon-dimensions);
+  height: var(--icon-dimensions);
+}
+
+.socials-icon g {
+  fill: var(--icon-color);
+}
+
+footer > p {
+  text-align: center;
+}
+
+.footer-list-container {
+  display: flex;
+  flex-direction: row;
+  gap: 6rem;
+  /* justify-content: space-around; */
+  width: 100%;
+}
+
+.footer-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-list > h3 {
+  margin-bottom: 1.4rem;
+}
+
+.footer-list > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.hidden {
+  visibility: hidden;
+  height: 0;
+}
+
+.visible {
+  visibility: visible;
+  height: 100%;
+}
+
+@media (max-width: 700px) {
+  .footer-list-container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .footer-list > h3 {
+    margin-bottom: 0.6rem;
+  }
+
+  .footer-list > ul {
+    margin-left: 2rem;
+  }
+}

@@ -1,0 +1,7 @@
+.modal-control-button {
+  width: 2.4rem;
+  height: 2.4rem;
+  background-color: transparent;
+  border: none;
+  display: flex;
+}
