@@ -4,7 +4,7 @@ export default function FooterLogoAndSocials() {
       <div className="logo"></div>
       <ul className="socials">
         <li>
-          <a href="https://github.com/attritionxd-oss/odin-project-cv_application">
+          <a href="https://github.com/attritionxd-oss/odin-project-memory_card">
             <svg className="socials-icon github-icon" viewBox="0 0 128 128">
               <title>GitHub</title>
               <desc>
