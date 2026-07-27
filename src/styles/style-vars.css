@@ -36,10 +36,10 @@
     BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell,
     "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
   font-family: var(--font-family-sans);
-  /* --font-monospace-default:
+  --font-monospace-default:
     ui-monospace, SFMono-Regular, "Cascadia Mono", "Roboto Mono",
     "DejaVu Sans Mono", "Liberation Mono", Menlo, Monaco, "Consolas",
-    "Source Code Pro", monospace; */
+    "Source Code Pro", monospace;
   font-size: 62.5%;
   --font-size: 1.4rem;
   --font-size-h2: 3rem;

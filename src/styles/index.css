@@ -47,6 +47,13 @@ a:hover {
   color: var(--color-purple-100);
 }
 
+code {
+  font-family: var(--font-monospace-default);
+  background-color: var(--color-mono-300);
+  padding: 0.2rem 0.7rem;
+  border-radius: 0.6rem;
+}
+
 ul {
   list-style: none;
 }
