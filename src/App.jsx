@@ -1,18 +1,24 @@
 import { useState } from "react";
 import "/src/styles/App.css";
+import "/src/styles/modal.css";
 import Header from "/src/components/Header";
 import Footer from "/src/components/Footer";
-import Main from "/src/components/Main";
+import Game from "/src/components/Game";
+import InfoModal from "./components/InfoModal";
 
 function App() {
-  const [isWelcomeOpen, setIsWelcomeOpen] = useState(false);
+  const [isInfoOpen, setIsInfoOpen] = useState(false);
+  const [isDebugEnabled, setIsDebugEnabled] = useState(false);
   return (
     <>
-      <Header
-        isOpen={isWelcomeOpen}
-        handleOpen={() => setIsWelcomeOpen(true)}
+      <Header isOpen={isInfoOpen} handleOpen={() => setIsInfoOpen(true)} />
+      <InfoModal
+        isOpen={isInfoOpen}
+        handleClose={() => setIsInfoOpen(false)}
+        isDebugEnabled={isDebugEnabled}
+        handleDebugToggle={setIsDebugEnabled}
       />
-      <Main />
+      <Game isDebugEnabled={isDebugEnabled} />
       <Footer />
     </>
   );
